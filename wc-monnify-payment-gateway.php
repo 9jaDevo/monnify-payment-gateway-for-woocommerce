@@ -6,13 +6,13 @@
  * Author: Adeleye Ayodeji
  * Author URI: http://adeleyeayodeji.com/
  * Description: WooCommerce payment gateway for Monnify
- * Version: 1.0.8
- * License: 1.0.8
+ * Version: 1.0.9
+ * License: 1.0.9
  * License URL: http://www.gnu.org/licenses/gpl-2.0.txt
  * text-domain: wc-monnify-payment-gateway
  */
 if (!defined('ABSPATH')) {
-    exit;
+    exit("You can not access file directly");
 }
 
 if (!in_array("woocommerce/woocommerce.php", apply_filters("active_plugins", get_option("active_plugins")))) return;
